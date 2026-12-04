@@ -8,6 +8,7 @@ import RajgirSection from './components/RajgirSection';
 import WhyChooseUs from './components/WhyChooseUs';
 import Amenities from './components/Amenities';
 import LocationAdvantage from './components/LocationAdvantage';
+import Gallery from './components/Gallery';
 import LegalDocuments from './components/LegalDocuments';
 import FAQ from './components/FAQ';
 import ContactForm from './components/ContactForm';
@@ -16,7 +17,6 @@ import FloatingCTAs from './components/FloatingCTAs';
 import SEOHead from './components/SEOHead';
 
 // Code-split heavy modals and subpages on demand
-const Gallery = lazy(() => import('./components/Gallery'));
 const AmenitiesPopup = lazy(() => import('./components/AmenitiesPopup'));
 const CookieBanner = lazy(() => import('./components/CookieBanner'));
 const NotFound = lazy(() => import('./components/NotFound'));
@@ -44,10 +44,6 @@ function PageLoader() {
   );
 }
 
-function SectionSkeleton({ minHeight = '400px' }: { minHeight?: string }) {
-  return <div style={{ minHeight }} className="w-full flex items-center justify-center" aria-hidden="true" />;
-}
-
 function Home() {
   return (
     <div className="font-sans antialiased text-white select-none overflow-x-hidden w-full max-w-full relative min-h-screen">
@@ -68,9 +64,7 @@ function Home() {
         <Amenities />
         <LocationAdvantage />
         <RajgirSection />
-        <Suspense fallback={<SectionSkeleton minHeight="400px" />}>
-          <Gallery />
-        </Suspense>
+        <Gallery />
         <LegalDocuments />
         <FAQ />
         <ContactForm />

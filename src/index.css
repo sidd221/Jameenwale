@@ -98,12 +98,6 @@ select:focus-visible {
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Off-screen rendering optimization: skip DOM layout/paint until scrolled near */
-#amenities, #location, #rajgir, #gallery, #legal, #faq, #contact {
-  content-visibility: auto;
-  contain-intrinsic-size: 1px 700px;
-}
-
 .accent-gold {
   color: #D4AF37;
 }

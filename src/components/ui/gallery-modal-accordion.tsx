@@ -338,13 +338,13 @@ export default function GalleryModalAccordion({
                 className="lg:col-span-7 relative overflow-hidden bg-black flex items-center justify-center cursor-pointer group min-h-[300px] sm:min-h-[360px]"
                 onClick={() => setModalIndex(activeSliderIndex)}
               >
-                <AnimatePresence mode="wait">
+                <AnimatePresence initial={false}>
                   <motion.div
                     key={filteredItems[activeSliderIndex].id}
-                    initial={{ opacity: 0, scale: 1.03 }}
-                    animate={{ opacity: 1, scale: 1 }}
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
-                    transition={{ duration: 0.4 }}
+                    transition={{ duration: 0.35 }}
                     className="absolute inset-0 w-full h-full flex items-center justify-center overflow-hidden"
                   >
                     {/* Ambient Layer for Consistent Depth */}
@@ -352,7 +352,6 @@ export default function GalleryModalAccordion({
                       src={filteredItems[activeSliderIndex].url}
                       alt=""
                       aria-hidden="true"
-                      loading="lazy"
                       decoding="async"
                       width="800"
                       height="600"
@@ -363,7 +362,6 @@ export default function GalleryModalAccordion({
                     <img
                       src={filteredItems[activeSliderIndex].url}
                       alt={filteredItems[activeSliderIndex].title}
-                      loading="lazy"
                       decoding="async"
                       width="800"
                       height="600"
@@ -571,7 +569,6 @@ export default function GalleryModalAccordion({
                 <img
                   src={currentModalItem.url}
                   alt={currentModalItem.title}
-                  loading="lazy"
                   decoding="async"
                   width="1200"
                   height="900"
