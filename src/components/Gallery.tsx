@@ -6,7 +6,7 @@ export default function Gallery() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="text-center max-w-3xl mx-auto mb-12 text-white">
-          <h4 className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Portfolio</h4>
+          <p className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Portfolio</p>
           <h2 className="text-4xl md:text-5xl font-extrabold text-white leading-tight tracking-tight">
             A Glimpse of <span className="italic opacity-80">Excellence</span>
           </h2>

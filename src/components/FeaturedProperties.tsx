@@ -7,41 +7,32 @@ const properties = [
   {
     id: 1,
     name: 'Embassy Capital',
-    subtitle: 'Luxury Gated Society • Shivala More',
-    location: 'Shivala More Bodhgawa, Patna',
+    subtitle: 'Gated Community Plots • Danapur – Shivala Corridor',
+    location: 'Shivala More Bodhgawa, Near Danapur, Patna',
     price: '₹21 L onwards | 800 sq ft',
-    bhk: 'Ultra Luxury Gated Society',
+    bhk: 'Gated Residential Society',
     area: '4,500 sq.ft',
-    image: '/embassy.webp',
+    image: '/residential-plots-danapur.jpg',
+    webpImage: '/residential-plots-danapur.webp',
+    alt: 'Residential plots in Danapur Bihar',
     tags: ['7 Min to Saguna More', 'Boundary Wall'],
     pdf: 'shivala.pdf',
-    slug: '/plots-in-shivala-patna',
+    slug: '/plots-for-sale-in-danapur',
   },
   {
     id: 2,
     name: 'IT Park',
-    subtitle: 'Premium Gated Plots • Bihta Corridor',
+    subtitle: 'Planned Residential & Commercial Plots • Bihta Corridor',
     location: 'Opposite to NIT, Bihta Patna',
     price: '₹28 L onwards | 1000 sq ft',
     bhk: 'Residential & Commercial Plots',
     area: '3,200 sq.ft',
     image: '/it.webp',
-    tags: ['IT Corridor', 'RERA Approved'],
+    webpImage: '/it.webp',
+    alt: 'IT Park residential and commercial plots in Bihta Patna - JameenWale',
+    tags: ['Bihta IT Corridor', 'Demarcated Plots'],
     pdf: 'it.pdf',
     slug: '/plots-for-sale-in-bihta',
-  },
-  {
-    id: 3,
-    name: 'Seven Crown',
-    subtitle: 'Eco-Living Residential Plots • Rajgir',
-    location: 'Silao, Rajgir, Nalanda',
-    price: '₹22 L onwards | 900 sq ft',
-    bhk: 'Gated Society Plots in Rajgir',
-    area: '2,800 sq.ft',
-    image: '/rajgir.webp',
-    tags: ['Nalanda Tourism Corridor', 'Green Living'],
-    pdf: 'rajgir_brosher.pdf',
-    slug: '/plots-for-sale-in-rajgir',
   }
 ];
 
@@ -52,19 +43,19 @@ export default function FeaturedProperties() {
 
         {/* Header */}
         <div className="flex flex-col md:flex-row justify-between items-end mb-16">
-          <div className="max-w-2xl">
-            <p className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Verified Portfolio</p>
+          <div className="max-w-3xl">
+            <p className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Danapur &amp; West Patna Portfolio</p>
             <h2 className="text-4xl md:text-5xl font-extrabold text-white leading-tight tracking-tight">
-              Featured <span className="italic opacity-80">Plotted Townships</span>
+              Explore Residential Plots for Sale in <span className="italic accent-gold">Danapur</span>
             </h2>
-            <p className="mt-4 text-white/70 leading-relaxed font-light">
-              Explore our verified portfolio of premier gated township land developments across Patna, Bihta, and Rajgir, crafted for secure family living and maximum capital growth.
+            <p className="mt-4 text-white/75 leading-relaxed font-light">
+              Whether you plan to buy plots in Danapur for an independent family home or long-term land investment in Danapur, explore our gated community plots in Danapur&apos;s Shivala More growth corridor alongside our West Patna expansion belt in Bihta. We offer both affordable plots in Danapur starting at 800 sq.ft and larger premium plots in Danapur with planned road access for buyers looking for residential land in Danapur Patna.
             </p>
           </div>
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {properties.map((prop, index) => (
             <motion.div
               key={prop.id}
@@ -76,15 +67,18 @@ export default function FeaturedProperties() {
             >
               {/* Image Box */}
               <Link to={prop.slug} className="block relative h-64 overflow-hidden w-full border-b border-white/5">
-                <img
-                  src={prop.image}
-                  alt={`${prop.name} - ${prop.subtitle} in ${prop.location} - JameenWale`}
-                  width="800"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out opacity-85"
-                />
+                <picture>
+                  <source srcSet={prop.webpImage} type="image/webp" />
+                  <img
+                    src={prop.image}
+                    alt={prop.alt}
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out opacity-85"
+                  />
+                </picture>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
                 <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
                   {prop.tags.map((tag, tIdx) => (
@@ -144,15 +138,15 @@ export default function FeaturedProperties() {
         <div className="mt-12 p-6 glass rounded-xl border border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <div>
             <h3 className="text-sm font-bold text-white uppercase tracking-wider">Explore Corridors by Location</h3>
-            <p className="text-xs text-white/60 mt-0.5">Direct access to verified residential land clusters across Patna &amp; Bihar</p>
+            <p className="text-xs text-white/60 mt-0.5">Direct access to residential land corridors across Danapur, Patna &amp; Bihar</p>
           </div>
           <div className="flex flex-wrap gap-2">
+            <Link to="/plots-for-sale-in-danapur" className="px-3 py-1.5 rounded-sm bg-gold/15 border border-gold/40 hover:border-gold text-xs font-semibold text-gold transition-colors">Plots in Danapur</Link>
+            <Link to="/plots-in-shivala-patna" className="px-3 py-1.5 rounded-sm bg-white/5 border border-white/10 hover:border-gold text-xs font-semibold text-white/80 hover:text-gold transition-colors">Shivala More Project</Link>
             <Link to="/plots-for-sale-in-patna" className="px-3 py-1.5 rounded-sm bg-white/5 border border-white/10 hover:border-gold text-xs font-semibold text-white/80 hover:text-gold transition-colors">Patna Master Hub</Link>
-            <Link to="/plots-for-sale-in-bihar" className="px-3 py-1.5 rounded-sm bg-white/5 border border-white/10 hover:border-gold text-xs font-semibold text-white/80 hover:text-gold transition-colors">Bihar Overview</Link>
-            <Link to="/plots-for-sale-in-danapur" className="px-3 py-1.5 rounded-sm bg-white/5 border border-white/10 hover:border-gold text-xs font-semibold text-white/80 hover:text-gold transition-colors">Danapur Corridor</Link>
             <Link to="/plots-for-sale-in-bihta" className="px-3 py-1.5 rounded-sm bg-white/5 border border-white/10 hover:border-gold text-xs font-semibold text-white/80 hover:text-gold transition-colors">Bihta IT Hub</Link>
             <Link to="/plots-for-sale-in-naubatpur" className="px-3 py-1.5 rounded-sm bg-white/5 border border-white/10 hover:border-gold text-xs font-semibold text-white/80 hover:text-gold transition-colors">Naubatpur Ring Road</Link>
-            <Link to="/plots-for-sale-in-rajgir" className="px-3 py-1.5 rounded-sm bg-white/5 border border-white/10 hover:border-gold text-xs font-semibold text-white/80 hover:text-gold transition-colors">Rajgir Heritage</Link>
+            <Link to="/plots-for-sale-in-rajgir" className="px-3 py-1.5 rounded-sm bg-white/5 border border-white/10 hover:border-gold text-xs font-semibold text-white/80 hover:text-gold transition-colors">Rajgir Plots (Secondary)</Link>
           </div>
         </div>
       </div>

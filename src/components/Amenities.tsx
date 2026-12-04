@@ -21,7 +21,7 @@ export default function Amenities() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 glass p-6 sm:p-8 md:p-12">
         
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h4 className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Lifestyle Details</h4>
+          <p className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Lifestyle Details</p>
           <h2 className="text-4xl md:text-5xl font-extrabold leading-tight tracking-tight">
             Curated <span className="italic opacity-80">Amenities</span>
           </h2>

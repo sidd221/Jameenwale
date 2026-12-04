@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import FeaturedProperties from './components/FeaturedProperties';
+import RajgirSection from './components/RajgirSection';
 import WhyChooseUs from './components/WhyChooseUs';
 import Amenities from './components/Amenities';
 import LocationAdvantage from './components/LocationAdvantage';
@@ -54,8 +55,8 @@ function Home() {
         Skip to main content
       </a>
       <SEOHead
-        title="Plots for Sale in Patna | Residential Plots | JameenWale"
-        description="Explore residential plots in Patna, including Danapur, Shivala More and Bihta. View available plot details and enquire to arrange a site visit with JameenWale."
+        title="Plots for Sale in Danapur, Patna, Bihar | JameenWale"
+        description="Plots for sale in Danapur, Patna. Explore residential plots, gated community plots and land investment opportunities with JameenWale. Enquire today!"
         canonicalUrl="https://jameenwale.vercel.app/"
       />
       <Navbar />
@@ -66,6 +67,7 @@ function Home() {
         <WhyChooseUs />
         <Amenities />
         <LocationAdvantage />
+        <RajgirSection />
         <Suspense fallback={<SectionSkeleton minHeight="400px" />}>
           <Gallery />
         </Suspense>

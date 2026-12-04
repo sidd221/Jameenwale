@@ -77,8 +77,11 @@ export default function Footer() {
                 JAMEEN<span className="accent-gold">WALE</span>
               </span>
             </Link>
+            <p className="text-sm text-white/80 font-semibold leading-snug">
+              JameenWale – Property and Residential Plots in Danapur, Patna
+            </p>
             <p className="text-sm text-white/60 leading-relaxed font-light">
-              Real estate consultancy helping homebuilders and investors explore residential plots and planned gated land developments across Patna, Bihta, Danapur, Naubatpur, and Rajgir with legal document guidance and perimeter demarcation.
+              Independent real estate consultancy helping homebuilders and investors explore plots for sale in Danapur, Bihar, residential land in Patna, and secondary plots for sale in Rajgir for long-term property investment in Bihar.
             </p>
             <div className="flex space-x-4">
               <a href="https://www.facebook.com/share/1F8qBA6e1R/" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-sm bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold hover:border-gold hover:text-black transition-colors" aria-label="Facebook"><Facebook className="w-4 h-4" /></a>
@@ -92,12 +95,12 @@ export default function Footer() {
           <div className="lg:justify-self-center">
             <h3 className="text-white font-bold text-lg mb-6 tracking-tight">Prime Corridors &amp; Hubs</h3>
             <ul className="space-y-3.5 text-sm font-medium">
-              <li><Link to="/plots-for-sale-in-patna" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Plots for Sale in Patna</Link></li>
-              <li><Link to="/plots-for-sale-in-bihar" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Plots for Sale in Bihar</Link></li>
+              <li><Link to="/plots-for-sale-in-danapur" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Plots for Sale in Danapur, Bihar</Link></li>
+              <li><Link to="/plots-for-sale-in-patna" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Residential Land in Patna</Link></li>
+              <li><Link to="/plots-for-sale-in-rajgir" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Plots for Sale in Rajgir</Link></li>
+              <li><Link to="/plots-for-sale-in-bihar" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Property Investment in Bihar</Link></li>
               <li><Link to="/plots-for-sale-in-bihta" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Plots in Bihta (Opp. NIT)</Link></li>
-              <li><Link to="/plots-for-sale-in-danapur" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Plots in Danapur (Saguna Belt)</Link></li>
               <li><Link to="/plots-for-sale-in-naubatpur" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Plots in Naubatpur (AIIMS Ring Road)</Link></li>
-              <li><Link to="/plots-for-sale-in-rajgir" className="text-white/70 hover:text-gold transition-colors flex items-center gap-1.5"><span className="text-gold">›</span> Plots in Rajgir (Seven Crown Silao)</Link></li>
               <li><Link to="/land-buying-checklist-bihar" className="text-gold hover:underline font-bold transition-colors flex items-center gap-1.5"><span>›</span> Bihar Land Buying Checklist</Link></li>
             </ul>
           </div>

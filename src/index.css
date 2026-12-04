@@ -99,7 +99,7 @@ select:focus-visible {
 }
 
 /* Off-screen rendering optimization: skip DOM layout/paint until scrolled near */
-#amenities, #location, #gallery, #legal, #faq, #contact {
+#amenities, #location, #rajgir, #gallery, #legal, #faq, #contact {
   content-visibility: auto;
   contain-intrinsic-size: 1px 700px;
 }

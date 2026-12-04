@@ -16,14 +16,14 @@ export default function LocationAdvantage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest bg-gold/15 text-gold border border-gold/30 mb-3">
-            <FileText className="w-3.5 h-3.5" /> Govt. Approved Master Plan
+            <FileText className="w-3.5 h-3.5" /> Danapur &amp; West Patna Connectivity
           </div>
-          <h4 className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Connectivity</h4>
+          <p className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Connectivity</p>
           <h2 className="text-4xl md:text-5xl font-extrabold text-white leading-tight tracking-tight">
-            Prime <span className="italic opacity-80">Location Advantage</span>
+            Prime Location for Property Investment in <span className="italic accent-gold">Danapur, Patna</span>
           </h2>
-          <p className="mt-4 text-white/60 font-light text-lg">
-            Nestled in the heart of the city's most coveted neighborhood, keeping you connected to everything that matters.
+          <p className="mt-4 text-white/75 font-light text-base sm:text-lg leading-relaxed">
+            Our office in Rupaspur (Digha Danapur Nahar Road) and our Embassy Capital site at Shivala More connect homebuyers searching for property in Danapur Patna and land for sale in Danapur Bihar. Located 7–10 minutes from Saguna More, the site offers straightforward transit for buyers considering residential plots near Danapur, plots near Saguna More, and commuting corridors toward Gola Road, RPS More, and Danapur Khagaul Road.
           </p>
         </div>
 

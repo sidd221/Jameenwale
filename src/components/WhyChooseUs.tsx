@@ -5,22 +5,22 @@ export default function WhyChooseUs() {
   const reasons = [
     {
       title: 'Title Diligence & Registered Deeds',
-      description: 'Guidance through registered sale deeds (Kewala), Bihar Bhumi Khatiyan and Jamabandi records, and Circle Office mutation procedures.',
+      description: 'Buy residential plots in Danapur with guidance through registered sale deeds (Kewala), Bihar Bhumi Khatiyan and Jamabandi records, and Circle Office mutation.',
       icon: Shield
     },
     {
-      title: 'Gated Township Infrastructure',
-      description: 'Plotted societies planned with perimeter boundary walls, 30–40ft wide internal concrete roads, drainage, and entry gatehouse security.',
+      title: 'Plotted Development in Danapur Corridor',
+      description: 'Our Shivala More plotted development near Danapur is planned with perimeter boundary walls, 30–40ft internal roads, drainage, and gated entry security.',
       icon: Sparkles
     },
     {
-      title: 'High-Growth Transit Corridors',
-      description: 'Strategic locations along the Danapur-Bihta elevated road, AIIMS Patna outer ring road, and Bihta educational zone.',
+      title: 'Danapur Real Estate Growth Belt',
+      description: 'Strategic property investment in Patna along the Danapur-Bihta elevated corridor, AIIMS Patna outer ring road, and Bihta educational zone.',
       icon: TrendingUp
     },
     {
-      title: 'Bank Loan Eligibility',
-      description: 'Support with legal document collation for plot purchase and construction loan applications through major nationalized and private banks.',
+      title: 'Residential Land Investment in Bihar',
+      description: 'Support with legal document collation for plot purchase and construction loan applications through nationalized and private banks across Bihar.',
       icon: Handshake
     }
   ];
@@ -31,12 +31,12 @@ export default function WhyChooseUs() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           
           <div>
-            <h4 className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Our Approach</h4>
-            <h2 className="text-4xl md:text-5xl font-extrabold text-white leading-tight mb-6 tracking-tight">
-              Why Consult <br/> <span className="italic opacity-80">JameenWale?</span>
+            <p className="accent-gold font-bold uppercase tracking-widest text-sm mb-3">Our Approach</p>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight mb-6 tracking-tight">
+              Why Choose JameenWale for Buying <span className="italic accent-gold">Residential Plots in Danapur?</span>
             </h2>
             <p className="text-white/80 mb-8 leading-relaxed max-w-lg font-light">
-              We bring transparency, structured layout planning, and location intelligence together. JameenWale helps buyers navigate revenue documentation, inspect on-site boundary demarcations, and select suitable residential plots in Patna and surrounding growth belts.
+              We bring transparency, structured layout planning, and local Danapur real estate knowledge together. Whether you want to buy residential plots in Danapur for immediate homebuilding or evaluate residential land investment in Bihar, JameenWale helps you verify revenue records, inspect plot boundaries in person, and plan sound property investment in Patna.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
@@ -69,15 +69,18 @@ export default function WhyChooseUs() {
             transition={{ duration: 0.8 }}
             className="relative h-[600px] rounded-sm overflow-hidden shadow-2xl border border-white/10 bg-slate-800/80"
           >
-            <img 
-              src="/t.webp" 
-              alt="JameenWale Gated Township Real Estate Corporate Office in Patna Bihar" 
-              width="600"
-              height="600"
-              loading="lazy"
-              decoding="async"
-              className="w-full h-full object-cover"
-            />
+            <picture>
+              <source srcSet="/land-investment-patna.webp" type="image/webp" />
+              <img 
+                src="/land-investment-patna.jpg" 
+                alt="Land investment opportunities in Patna" 
+                width="900"
+                height="645"
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover"
+              />
+            </picture>
             {/* Overlay Gradient card */}
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent p-8 pt-32">
               <p className="text-white font-serif italic text-2xl mb-2">

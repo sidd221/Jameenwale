@@ -69,25 +69,28 @@ function CountUp({
   );
 }
 
-function AboutImage({ src, alt, className }: { src: string, alt: string, className?: string }) {
+function AboutImage({ src, webpSrc, alt, className }: { src: string, webpSrc?: string, alt: string, className?: string }) {
   return (
     <div className={`relative overflow-hidden bg-slate-800/80 ${className}`}>
-      <img 
-        src={src} 
-        alt={alt} 
-        width="800"
-        height="600"
-        loading="lazy"
-        decoding="async"
-        className="w-full h-full object-cover"
-      />
+      <picture>
+        {webpSrc && <source srcSet={webpSrc} type="image/webp" />}
+        <img 
+          src={src} 
+          alt={alt} 
+          width="800"
+          height="600"
+          loading="lazy"
+          decoding="async"
+          className="w-full h-full object-cover"
+        />
+      </picture>
     </div>
   );
 }
 
 export default function About() {
   const stats = [
-    { icon: Building, value: 3, suffix: ' Key Townships', label: 'Patna, Bihta & Rajgir' },
+    { icon: Building, value: 3, suffix: ' Key Townships', label: 'Danapur, Bihta & Rajgir' },
     { icon: Users, value: 7, suffix: ' Days / Week', label: 'Guided Site Visits' },
     { icon: Award, value: 100, suffix: '%', label: 'Boundary Demarcated Plots' },
   ];
@@ -108,8 +111,9 @@ export default function About() {
             <div className="relative z-10 w-4/5 ml-auto">
               {/* Main Image */}
               <AboutImage 
-                src="/h2.webp" 
-                alt="JameenWale planned residential plots and gated layout in Patna Bihar" 
+                src="/gated-community-danapur.jpg"
+                webpSrc="/gated-community-danapur.webp"
+                alt="Gated community plots in Danapur" 
                 className="rounded-sm shadow-xl aspect-[4/3]"
               />
             </div>
@@ -117,7 +121,7 @@ export default function About() {
               {/* Secondary Overlapping Image */}
               <AboutImage 
                 src="/h1.webp" 
-                alt="Residential plot development and boundary road infrastructure by JameenWale in Patna"
+                alt="Residential plot demarcation and road layout in Danapur, Patna"
                 className="border-8 border-[#0f172a] rounded-sm shadow-2xl aspect-[4/3]"
               />
             </div>
@@ -138,7 +142,7 @@ export default function About() {
               Planned Land Ownership with <br/> <span className="italic opacity-80">Legal Transparency</span>
             </h2>
             <p className="text-white/80 mb-6 leading-relaxed">
-              JameenWale is an independent real estate consultancy focused on residential plots and planned gated land developments across Patna and Bihar. We assist homebuilders and investors in discovering title-checked residential land in key growth corridors, including Shivala More, Danapur, Bihta, and Rajgir.
+              JameenWale is an independent real estate consultancy focused on residential plots in Danapur, Patna, and planned gated land developments across Bihar. Headquartered on Digha Danapur Nahar Road in Rupaspur, we assist homebuilders and investors in exploring residential land in Danapur (Shivala More corridor), Bihta, and Rajgir.
             </p>
             <p className="text-white/80 mb-8 leading-relaxed">
               Our advisory practice prioritizes clear property diligence. We guide buyers through registered sale deeds (Kewala), Bihar Bhumi Jamabandi records, and Circle Office mutation procedures, while ensuring projects feature physical boundary walls, planned internal roads, and access to bank financing.

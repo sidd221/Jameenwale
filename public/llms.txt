@@ -1,49 +1,37 @@
-# JameenWale - Plots for Sale in Patna & Bihar Real Estate
+# JameenWale - Plots for Sale in Danapur, Patna & Rajgir, Bihar
 
-> JameenWale is an independent real estate advisory firm specializing in residential plots for sale in Patna, Danapur, Shivala More, Bihta, Naubatpur, and Rajgir Nalanda.
+> JameenWale is an independent real estate consultancy primarily focused on residential plots for sale in Danapur, Patna (Shivala More corridor), with a secondary destination for residential plots in Rajgir, Nalanda, Bihar, and additional plotted developments in Bihta and Naubatpur.
 
 ## Core Information
 - Website: https://jameenwale.vercel.app/
-- Headquarters: 5th floor, Leads Tower, Rupaspur, Digha Danapur Nahar Road, landmark: Kaali Mandir, Patna 801503, Bihar, India
-- Contact Phone: +91 6287220163
-- Official WhatsApp: +91 7979098902
-- Primary Lead Email: anish248patel@gmail.com
-- CC Lead Email: siddhantsinha999@gmail.com
+- Primary Market: Danapur, Patna, Bihar (Saguna More, Shivala More, Gola Road, RPS More, Danapur Khagaul Road commute belt)
+- Secondary Market: Rajgir, Nalanda, Bihar
+- Office Address: 5th Floor, Leads Tower, Rupaspur, Digha Danapur Nahar Road, Landmark: Kaali Mandir, Patna 801503, Bihar, India
+- General Helpline: +91 6287220163
+- WhatsApp Lead Enquiries: +91 7979098902
+- Email: Anish248patel@gmail.com
+- Working Hours: Mon – Sun, 8:00 AM – 8:00 PM IST
 
 ## Priority Landing Pages & Corridors
-- [Plots for Sale in Patna](https://jameenwale.vercel.app/plots-for-sale-in-patna): Primary regional hub covering verified residential plots and land for sale across Patna (Shivala More, Danapur, Bihta).
-- [Plots for Sale in Bihar](https://jameenwale.vercel.app/plots-for-sale-in-bihar): Statewide plotted land portfolio covering Patna Metropolitan, Bihta, Danapur, Naubatpur, Rajgir, and custom sourcing advisory for Gaya, Muzaffarpur, and Bhagalpur.
-- [Plots for Sale in Bihta](https://jameenwale.vercel.app/plots-for-sale-in-bihta): IT Park gated residential & commercial plots opposite NIT Patna, close to IIT Patna & Bihta Airport. Starting ₹28 Lakh.
-- [Plots for Sale in Danapur](https://jameenwale.vercel.app/plots-for-sale-in-danapur): Embassy Capital at Shivala More, 7 mins from Saguna More & Danapur Railway Station. Starting ₹21 Lakh.
-- [Plots for Sale in Naubatpur](https://jameenwale.vercel.app/plots-for-sale-in-naubatpur): Gated plots near AIIMS Patna & Bihta-Sarmera 6-lane Outer Ring Road (SH-78). Starting ₹20 Lakh.
-- [Plots for Sale in Rajgir](https://jameenwale.vercel.app/plots-for-sale-in-rajgir): Seven Crown eco-living residential plots in Silao along Nalanda-Rajgir tourism corridor. Starting ₹22 Lakh.
-- [Embassy Capital Shivala More](https://jameenwale.vercel.app/plots-in-shivala-patna): Luxury gated township project details.
-- [Bihar Land Buying Checklist](https://jameenwale.vercel.app/land-buying-checklist-bihar): Comprehensive 6-step legal due diligence guide on Kewala (Sale Deed), Khatiyan, Jamabandi, and Mutation.
+- [Homepage – Plots for Sale in Danapur, Patna](https://jameenwale.vercel.app/): Overview of residential plots in Danapur, gated community plots, location connectivity, and site visit booking.
+- [Plots for Sale in Danapur](https://jameenwale.vercel.app/plots-for-sale-in-danapur): Embassy Capital at Shivala More, 7–10 mins from Saguna More & Danapur Railway Station. Starting ₹21 Lakh (800 sq.ft).
+- [Plots in Shivala More Patna](https://jameenwale.vercel.app/plots-in-shivala-patna): Embassy Capital gated society project details, boundary walls, 30–40ft wide roads.
+- [Plots for Sale in Patna](https://jameenwale.vercel.app/plots-for-sale-in-patna): Regional hub covering residential plots and land for sale across Patna corridors.
+- [Plots for Sale in Bihta](https://jameenwale.vercel.app/plots-for-sale-in-bihta): IT Park residential & commercial plots opposite NIT Patna, near IIT Patna & Bihta Airport corridor. Starting ₹28 Lakh (1,000 sq.ft).
+- [Plots for Sale in Rajgir](https://jameenwale.vercel.app/plots-for-sale-in-rajgir): Secondary destination — Seven Crown residential plots in Silao along the Nalanda-Rajgir corridor. Starting ₹22 Lakh (900 sq.ft).
+- [Plots for Sale in Naubatpur](https://jameenwale.vercel.app/plots-for-sale-in-naubatpur): Residential plots near AIIMS Patna & Bihta-Sarmera Outer Ring Road (SH-78). Starting ₹20 Lakh.
+- [Plots for Sale in Bihar](https://jameenwale.vercel.app/plots-for-sale-in-bihar): Statewide plotted land portfolio across Bihar growth corridors.
+- [Bihar Land Buying Checklist](https://jameenwale.vercel.app/land-buying-checklist-bihar): Step-by-step buyer guide covering Registered Sale Deed (Kewala), Khatiyan, Bihar Bhumi Jamabandi, and Dakhil-Kharij (Mutation).
 
-## Strategic Real Estate Focus
-- Plots for sale in Patna
-- Land for sale in Patna
-- Residential plots in Patna
-- Residential land in Patna
-- Plots for sale in Bihar
-- Land for sale in Bihar
-- Residential plots in Bihar
-- Plots for sale in Bihta
-- Plots for sale in Danapur
-- Plots for sale in Naubatpur
-- Plots for sale in Rajgir
-- Gated community plots in Patna
-- Verified freehold land in Bihar
-
-## Legal Verification Standards
-Every plot offered by JameenWale undergoes rigorous revenue title scrutiny:
-1. 30-year Registered Sale Deed (Kewala) chain verification
-2. Bihar Bhumi portal online Jamabandi cross-verification
-3. Circle Office Dakhil-Kharij (Mutation) receipt confirmation
-4. Land Possession Certificate (LPC) validation
-5. Concrete boundary demarcation with 30-40ft wide internal roads
+## Document Verification Guidance
+JameenWale encourages prospective buyers to inspect and independently verify revenue records with a qualified property lawyer prior to purchase:
+1. Registered Sale Deed (Kewala) & 30-year chain of deeds
+2. Online Jamabandi & Khatiyan verification on Bihar Bhumi portal (biharbhumi.bihar.gov.in)
+3. Circle Office Dakhil-Kharij (Mutation) & current Lagaan revenue receipts
+4. Land Possession Certificate (LPC) & Non-Encumbrance Certificate (EC)
+5. Physical plot demarcation, cornerstones, and road approach verification during site visit
 
 ## Contact & Site Visit
-- Phone: +91 6287220163
-- Free Site Visit Booking: https://jameenwale.vercel.app/
+- Direct Helpline: +91 6287220163
+- WhatsApp Enquiries: https://wa.me/917979098902
 - Sitemap: https://jameenwale.vercel.app/sitemap.xml

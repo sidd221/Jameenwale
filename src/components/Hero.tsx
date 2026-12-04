@@ -26,7 +26,7 @@ export default function Hero() {
         name: formData.name,
         phone: formData.phone,
         email: formData.email,
-        project: 'Patna Regional Plots & Land',
+        project: 'Plots for Sale in Danapur, Patna',
       });
       setWhatsappUrl(url);
 
@@ -52,17 +52,22 @@ export default function Hero() {
     <section id="home" className="relative min-h-[100vh] flex items-center justify-center pt-20">
       {/* Background Image & Overlay */}
       <div className="absolute inset-0 z-0 bg-[#0F172A] overflow-hidden">
-        <img
-          src="/hero-800.webp"
-          srcSet="/hero-480.webp 480w, /hero-640.webp 640w, /hero-800.webp 800w, /hero-1280.webp 1280w"
-          sizes="(max-width: 480px) 480px, (max-width: 768px) 768px, 100vw"
-          alt="Residential plots and planned gated land in Patna - JameenWale"
-          width="1280"
-          height="853"
-          fetchPriority="high"
-          decoding="async"
-          className="w-full h-full object-cover object-center opacity-30"
-        />
+        <picture>
+          <source
+            srcSet="/plots-for-sale-in-danapur-480.webp 480w, /plots-for-sale-in-danapur-640.webp 640w, /plots-for-sale-in-danapur-800.webp 800w, /plots-for-sale-in-danapur-1280.webp 1280w"
+            sizes="(max-width: 480px) 480px, (max-width: 768px) 768px, 100vw"
+            type="image/webp"
+          />
+          <img
+            src="/plots-for-sale-in-danapur.jpg"
+            alt="Residential plots for sale in Danapur Patna"
+            width="1280"
+            height="853"
+            fetchPriority="high"
+            decoding="async"
+            className="w-full h-full object-cover object-center opacity-30"
+          />
+        </picture>
         <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-[#0F172A]/40 to-transparent"></div>
       </div>
 
@@ -72,14 +77,14 @@ export default function Hero() {
         <div className="w-full md:w-3/5 text-white overflow-visible">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 glass rounded-full text-xs font-semibold mb-6">
             <span className="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
-            PATNA RESIDENTIAL LAND
+            DANAPUR, PATNA • RESIDENTIAL LAND
           </div>
           <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.15] mb-6 overflow-visible">
-            <span className="block text-white">Residential Plots for Sale in Patna</span>
-            <span className="block accent-gold italic font-medium text-xl sm:text-2xl md:text-3xl mt-2 font-serif">Planned Gated Community Land &amp; Residential Plots</span>
+            <span className="text-white">Premium Residential Plots for Sale in </span>
+            <span className="accent-gold">Danapur, Patna</span>
           </h1>
-          <p className="text-base sm:text-lg text-white/80 mb-8 max-w-lg font-light leading-relaxed">
-            Explore residential plots in Patna, including Danapur, Shivala More and Bihta. View available plot details, review revenue documentation, and enquire to arrange a site visit with JameenWale.
+          <p className="text-base sm:text-lg text-white/80 mb-8 max-w-xl font-light leading-relaxed">
+            Discover residential plots for sale in Danapur, Patna. Explore premium plotted developments, residential land in Danapur Patna, and long-term property investment in Danapur with JameenWale—plus selective plots in Bihta and Rajgir.
           </p>
 
           {/* Highlights Badges */}
@@ -93,8 +98,8 @@ export default function Hero() {
               <div className="text-[10px] uppercase tracking-[1px] opacity-60">Happy Customers</div>
             </div>
             <div className="space-y-1 border-l-0 lg:border-l border-white/20 pl-0 lg:pl-6">
-              <div className="text-xl sm:text-2xl font-bold tracking-tight">Patna, Bihar</div>
-              <div className="text-[10px] uppercase tracking-[1px] opacity-60">Location</div>
+              <div className="text-xl sm:text-2xl font-bold tracking-tight">Danapur, Patna</div>
+              <div className="text-[10px] uppercase tracking-[1px] opacity-60">Primary Market</div>
             </div>
             <div className="space-y-1 flex items-center justify-start border-l border-white/20 pl-4 sm:pl-6">
               <div className="text-sm sm:text-base font-medium italic opacity-90 leading-tight">
@@ -105,13 +110,18 @@ export default function Hero() {
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
             <a 
-              href="brochure.pdf" 
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackBrochureDownload('Hero Overview Brochure')}
+              href="#properties"
+              onClick={(e) => {
+                e.preventDefault();
+                const elem = document.getElementById('properties');
+                if (elem) {
+                  const targetPosition = elem.getBoundingClientRect().top + window.scrollY - 75;
+                  window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                }
+              }}
               className="px-8 py-4 bg-gold text-black font-bold flex items-center justify-center rounded-sm text-sm tracking-widest uppercase shadow-lg hover:opacity-90 transition-all active:scale-95"
             >
-              Get Brochure <ArrowRight className="ml-2 w-5 h-5" />
+              Explore Plots in Danapur <ArrowRight className="ml-2 w-5 h-5" />
             </a>
             
             <a 
@@ -119,7 +129,18 @@ export default function Hero() {
               onClick={() => trackPhoneClick('Hero Book Site Visit')}
               className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-bold flex items-center justify-center rounded-sm text-sm tracking-widest uppercase border border-white/20 backdrop-blur-md shadow-lg transition-all active:scale-95 gap-2"
             >
-              <Phone className="w-4 h-4 text-gold" /> Book Site Visit
+              <Phone className="w-4 h-4 text-gold" /> Book a Site Visit
+            </a>
+          </div>
+          <div className="mt-3">
+            <a
+              href="brochure.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackBrochureDownload('Hero Overview Brochure')}
+              className="inline-flex items-center gap-1.5 text-xs text-gold/90 hover:text-gold underline underline-offset-4 font-medium"
+            >
+              Download Project Overview Brochure (PDF) <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>
 
@@ -211,7 +232,7 @@ export default function Hero() {
                 className="w-full py-4 mt-4 bg-white text-black font-bold rounded-sm text-sm uppercase tracking-widest hover:bg-gray-100 transition-colors disabled:opacity-75 disabled:hover:bg-white disabled:cursor-not-allowed cursor-pointer flex items-center justify-center gap-2"
               >
                 <WhatsAppIcon className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>{status === 'submitting' ? 'Opening WhatsApp...' : status === 'success' ? 'Opening WhatsApp...' : status === 'error' ? 'Retry via WhatsApp' : 'Get Details on WhatsApp'}</span>
+                <span>{status === 'submitting' ? 'Opening WhatsApp...' : status === 'success' ? 'Opening WhatsApp...' : status === 'error' ? 'Retry via WhatsApp' : 'Enquire About Plots'}</span>
               </button>
 
               {status === 'success' && (

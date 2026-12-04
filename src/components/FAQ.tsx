@@ -19,170 +19,121 @@ interface FAQItem {
 const faqData: FAQItem[] = [
   {
     id: 1,
-    category: 'legal',
-    question: "What should I check before buying a residential plot in Patna?",
+    category: 'location',
+    question: "Where can I find plots for sale in Danapur?",
     answer: (
       <div className="space-y-2">
         <p>
-          Before buying a residential plot in Patna, verify the seller’s registered sale deed (Kewala), check 30-year chain deeds, examine online Jamabandi revenue records on the Bihar Bhumi portal, confirm Circle Office mutation (Dakhil-Kharij), and obtain an encumbrance certificate. We also recommend independent legal review by a qualified property lawyer.
+          You can find residential plots for sale in Danapur and its nearby Shivala More growth corridor through JameenWale. Our flagship plotted society, Embassy Capital, sits along the Danapur-Bihta elevated corridor, about 7 to 10 minutes from Saguna More and Danapur Railway Station, with convenient access from Danapur Khagaul Road, RPS More, and Gola Road.
         </p>
         <p className="text-xs text-white/60">
-          Review our comprehensive{' '}
-          <Link to="/land-buying-checklist-bihar" className="text-gold underline hover:text-white">
-            Bihar Land Buying Checklist
+          Explore details on our{' '}
+          <Link to="/plots-for-sale-in-danapur" className="text-gold underline hover:text-white">
+            Plots for Sale in Danapur
           </Link>{' '}
-          for a step-by-step walkthrough on Khatiyan and revenue ledger verification.
+          and{' '}
+          <Link to="/plots-in-shivala-patna" className="text-gold underline hover:text-white">
+            Embassy Capital Shivala More
+          </Link>{' '}
+          pages.
         </p>
       </div>
     )
   },
   {
     id: 2,
-    category: 'investment',
-    question: "How can I arrange a site visit with JameenWale?",
+    category: 'financing',
+    question: "What is the price of residential plots in Danapur?",
     answer: (
       <div className="space-y-2">
         <p>
-          You can arrange a guided site visit by calling our direct helpline at +91 6287220163, submitting any inquiry form on this website, or messaging us on WhatsApp. Our field team arranges physical site inspections across Patna, Danapur, and Bihta seven days a week.
-        </p>
-        <p className="text-xs text-white/60">
-          We offer vehicle assistance and on-site coordinate inspection so you can evaluate access roads, surrounding developments, and physical boundary demarcations in person.
+          At JameenWale, residential plots near Danapur at Embassy Capital (Shivala More) start from ₹21 Lakh for an 800 sq.ft plot, with larger 1,000 to 2,400+ sq.ft options available. Final pricing varies based on plot dimensions, road frontage width, corner positioning, and exact block location within the project layout. Contact our office for current availability and rate sheets.
         </p>
       </div>
     )
   },
   {
     id: 3,
-    category: 'location',
-    question: "What plot sizes are available in Danapur and Bihta?",
+    category: 'legal',
+    question: "How can I buy land in Danapur, Patna?",
     answer: (
       <div className="space-y-2">
         <p>
-          In the Danapur and Shivala More corridor, residential plots typically start from 800 sq.ft up to 2,400 sq.ft at Embassy Capital. In Bihta opposite NIT, plots range from 1,000 sq.ft to 3,200 sq.ft, suitable for both independent residential homes and commercial setups.
-        </p>
-        <p className="text-xs text-white/60">
-          Explore specific layout dimensions on our{' '}
-          <Link to="/plots-for-sale-in-danapur" className="text-gold underline hover:text-white">
-            Plots in Danapur
-          </Link>{' '}
-          and{' '}
-          <Link to="/plots-for-sale-in-bihta" className="text-gold underline hover:text-white">
-            Plots in Bihta
-          </Link>{' '}
-          project pages.
+          To buy land in Danapur, Patna with JameenWale, start by scheduling a guided physical site inspection with our Rupaspur office team. Once you select a demarcated plot, review the 30-year chain of sale deeds (Kewala), Bihar Bhumi Jamabandi records, and non-encumbrance documents with your legal advisor before completing stamp duty registration and Circle Office Dakhil-Kharij mutation.
         </p>
       </div>
     )
   },
   {
     id: 4,
-    category: 'financing',
-    question: "What costs should I consider when purchasing a plot in Patna?",
+    category: 'location',
+    question: "Are gated community plots available in Danapur?",
     answer: (
       <div className="space-y-2">
         <p>
-          Beyond the base plot purchase price, buyers must account for Bihar state registration charges and stamp duty (typically 6% stamp duty plus 2% registration fee), legal verification fees, mutation charges, boundary demarcation expenses, and eventual utility connection charges for electricity and municipal or society services.
-        </p>
-        <p className="text-xs text-white/60">
-          For customized cost estimates, reach out via our enquiry forms or call our helpline directly.
+          Yes, gated community plots are available in the Danapur-Shivala More corridor through Embassy Capital. The plotted development features perimeter boundary walls, guarded entry gates, CCTV surveillance, 30ft to 40ft wide internal roads, underground drainage, electricity infrastructure, and demarcated plot corners, offering families a structured residential environment close to Saguna More and Bailey Road.
         </p>
       </div>
     )
   },
   {
     id: 5,
-    category: 'legal',
-    question: "What documents should I ask to review before buying land in Bihar?",
+    category: 'investment',
+    question: "Is Danapur a good location for property investment?",
     answer: (
       <div className="space-y-2">
         <p>
-          Always ask for the certified Registered Sale Deed (Kewala), Khatiyan (cadastral survey extract), current revenue receipt (Lagaan Rasid), online Jamabandi printout from biharbhumi.bihar.gov.in, Land Possession Certificate (LPC), non-encumbrance certificate, and approved layout drawings.
-        </p>
-        <p className="text-xs text-white/60">
-          Read our guide on{' '}
-          <Link to="/land-buying-checklist-bihar" className="text-gold underline hover:text-white">
-            essential property documents in Bihar
-          </Link>{' '}
-          to understand the legal role of each record before executing an agreement.
+          Danapur is widely regarded as one of West Patna’s active residential corridors for property investment. Ongoing infrastructure such as the Danapur-Bihta elevated road, proximity to Danapur Railway Station, Saguna More, Gola Road, RPS More, and the upcoming Bihta civil airport expansion supports steady residential demand from homebuilders and long-term land investors.
         </p>
       </div>
     )
   },
   {
     id: 6,
-    category: 'investment',
-    question: "How can I enquire about an available residential plot?",
+    category: 'legal',
+    question: "What documents should I check before buying land?",
     answer: (
       <div className="space-y-2">
         <p>
-          To enquire about pricing, layout plans, or current plot availability, fill out our quick enquiry form, call our customer helpline at +91 6287220163, or connect via WhatsApp at +91 7979098902. Our property advisors will share current brochures, site photos, and layout maps.
+          Before purchasing any residential plot in Bihar, check the Registered Sale Deed (Kewala) with a 30-year chain of deeds, Khatiyan extract, online Jamabandi records on the Bihar Bhumi portal, up-to-date Lagaan revenue receipts, Land Possession Certificate (LPC), and an encumbrance certificate. We strongly advise independent verification through a qualified local property lawyer prior to registration.
         </p>
         <p className="text-xs text-white/60">
-          Inquiries are handled directly by our Patna office with transparent communication and no broker intermediaries.
+          Review our step-by-step{' '}
+          <Link to="/land-buying-checklist-bihar" className="text-gold underline hover:text-white">
+            Bihar Land Buying Checklist
+          </Link>{' '}
+          for full verification guidance.
         </p>
       </div>
     )
   },
   {
     id: 7,
-    category: 'legal',
-    question: "What information should I confirm before visiting a property?",
+    category: 'location',
+    question: "Where can I find residential plots in Rajgir?",
     answer: (
       <div className="space-y-2">
         <p>
-          Before visiting, confirm the exact Mauza, Thana number, and Khesra/plot numbers, the road approach width (such as 30ft or 40ft internal roads), whether the plot has clear boundary cornerstones, local flood and drainage conditions, and proximity to key transit routes like the Danapur-Bihta elevated expressway.
+          JameenWale offers residential plots in Rajgir through our secondary township project, Seven Crown, located in Silao along the Rajgir-Nalanda corridor. Starting from ₹22 Lakh for 900 sq.ft, the plotted layout provides gated perimeter demarcation, paved internal roads, and highway connectivity near Nalanda University and Rajgir’s key tourism landmarks, ideal for second homes or long-term land holding.
         </p>
         <p className="text-xs text-white/60">
-          Our advisors provide pre-visit location maps and road access details so you can prepare your questions beforehand.
+          View layout details on our{' '}
+          <Link to="/plots-for-sale-in-rajgir" className="text-gold underline hover:text-white">
+            Plots for Sale in Rajgir
+          </Link>{' '}
+          page.
         </p>
       </div>
     )
   },
   {
     id: 8,
-    category: 'location',
-    question: "What connectivity does Shivala More offer to Saguna More and Danapur?",
+    category: 'investment',
+    question: "How can I book a site visit with JameenWale?",
     answer: (
       <div className="space-y-2">
         <p>
-          Shivala More is located approximately 7 to 10 minutes from Saguna More via the Danapur-Bihta elevated highway corridor. This arterial route provides rapid connectivity between Danapur Railway Station, AIIMS Patna, Patna Airport, and the educational hub at Bihta (IIT and NIT campuses).
-        </p>
-        <p className="text-xs text-white/60">
-          Learn more about projects in this corridor on our{' '}
-          <Link to="/plots-in-shivala-patna" className="text-gold underline hover:text-white">
-            Embassy Capital Shivala More
-          </Link>{' '}
-          overview.
-        </p>
-      </div>
-    )
-  },
-  {
-    id: 9,
-    category: 'financing',
-    question: "Are bank loans available for purchasing residential plots in Patna?",
-    answer: (
-      <div className="space-y-2">
-        <p>
-          Yes, residential plot purchase and composite land-plus-construction loans are available for title-verified properties through major public and private banks. Approval depends on clear title documentation, mutation records, and individual borrower creditworthiness and income verification under the lending bank’s underwriting criteria.
-        </p>
-        <p className="text-xs text-white/60">
-          We assist prospective buyers by assembling required title paperwork for submission to lending institutions.
-        </p>
-      </div>
-    )
-  },
-  {
-    id: 10,
-    category: 'location',
-    question: "What amenities are included in gated plotted developments in Bihta and Patna?",
-    answer: (
-      <div className="space-y-2">
-        <p>
-          Plotted developments in our portfolio feature secure perimeter boundary walls, 30ft to 40ft wide internal concrete roads, underground drainage systems, dedicated electricity transformer connections, street lighting provisions, entry gatehouse security, and demarcated open spaces for community parks and plantation.
-        </p>
-        <p className="text-xs text-white/60">
-          Specific amenity details vary by project; layout drawings and specifications are available in our downloadable project brochures.
+          You can book a guided site visit seven days a week between 8:00 AM and 8:00 PM by calling our helpline at +91 6287220163, sending a WhatsApp inquiry to +91 7979098902, or filling out any enquiry form on this website. You can also visit our office at 5th Floor, Leads Tower, Rupaspur, Digha Danapur Nahar Road, Patna.
         </p>
       </div>
     )
@@ -218,7 +169,7 @@ export default function FAQ() {
             Frequently Asked <span className="text-gold italic font-normal">Questions</span>
           </h2>
           <p className="text-white/70 text-sm md:text-base mt-3 font-light leading-relaxed">
-            Everything you need to know about buying verified residential & commercial plots, legal verification, and high-ROI investments in Patna, Bihar.
+            Everything you need to know about plots for sale in Danapur, Patna, legal title checks, site visits, and secondary plots in Rajgir, Bihar.
           </p>
         </div>
 
@@ -227,7 +178,7 @@ export default function FAQ() {
           <div className="flex flex-wrap items-center justify-center gap-2">
             {[
               { id: 'all', label: 'All FAQs' },
-              { id: 'legal', label: 'Legal & RERA' },
+              { id: 'legal', label: 'Legal & Title' },
               { id: 'investment', label: 'Investment & ROI' },
               { id: 'location', label: 'Locations & Plots' },
               { id: 'financing', label: 'Loans & EMI' },
