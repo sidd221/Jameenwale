@@ -33,6 +33,21 @@ const properties = [
     tags: ['Bihta IT Corridor', 'Demarcated Plots'],
     pdf: 'it.pdf',
     slug: '/plots-for-sale-in-bihta',
+  },
+  {
+    id: 3,
+    name: 'Seven Crown',
+    subtitle: 'Secondary Location • Eco-Living Plots, Rajgir',
+    location: 'Silao, Rajgir, Nalanda, Bihar',
+    price: '₹22 L onwards | 900 sq ft',
+    bhk: 'Gated Society Plots in Rajgir',
+    area: '2,800 sq.ft',
+    image: '/plots-for-sale-rajgir.jpg',
+    webpImage: '/plots-for-sale-rajgir.webp',
+    alt: 'Residential plots for sale in Rajgir Bihar',
+    tags: ['Secondary Location', 'Nalanda Corridor'],
+    pdf: 'rajgir_brosher.pdf',
+    slug: '/plots-for-sale-in-rajgir',
   }
 ];
 
@@ -55,7 +70,7 @@ export default function FeaturedProperties() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {properties.map((prop, index) => (
             <motion.div
               key={prop.id}
